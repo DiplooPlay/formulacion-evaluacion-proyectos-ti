@@ -26,7 +26,8 @@ import DesignThinkingTestear from '../components/DesignThinkingTestear.astro';
 	description="Adecuación de la infraestructura física y controles de acceso del nodo de red de la sede Lima bajo los estándares de la norma ISO/IEC 27001."
 	projectName="Coval Perú · ISO 27001"
 >
-	<main class="max-w-3xl mx-auto px-4 sm:px-6 py-10 lg:py-14">
+	<main class="px-4 sm:px-6 md:pl-20 md:pr-8 lg:pl-20 lg:pr-10 2xl:px-10 py-10 lg:py-14">
+		<div class="max-w-3xl mx-auto">
 		<!-- Encabezado del Proyecto -->
 		<header class="border-b border-neutral-200 pb-8 mb-8">
 			<div class="flex flex-wrap items-center gap-2 text-xs text-neutral-500 font-medium mb-3">
@@ -167,7 +168,10 @@ import DesignThinkingTestear from '../components/DesignThinkingTestear.astro';
 				</div>
 			</div>
 		</section>
+		</div>
 
+		<!-- Contenedor amplio a partir de la Sección 2 -->
+		<div class="max-w-7xl mx-auto">
 		<!-- ============================================================== -->
 		<!-- SECCIÓN 2: METODOLOGÍA Y JUICIO DE EXPERTOS                   -->
 		<!-- ============================================================== -->
@@ -182,7 +186,7 @@ import DesignThinkingTestear from '../components/DesignThinkingTestear.astro';
 					<span class="w-1.5 h-4 bg-neutral-900 rounded-full inline-block"></span>
 					2.1. Modelo de consultoría externa
 				</h3>
-				<div class="space-y-3 text-neutral-700 leading-relaxed text-sm sm:text-base">
+				<div class="max-w-4xl space-y-3 text-neutral-700 leading-relaxed text-sm sm:text-base">
 					<p>
 						El proyecto se desarrolla como una consultoría técnica realizada por estudiantes de la UNTELS, en el marco del curso de Formulación y Evaluación de Proyectos TI.
 					</p>
@@ -199,47 +203,49 @@ import DesignThinkingTestear from '../components/DesignThinkingTestear.astro';
 					2.2. Aplicación del juicio de expertos
 				</h3>
 				<div class="space-y-4 text-neutral-700 leading-relaxed text-sm sm:text-base">
-					<p>
+					<p class="max-w-4xl">
 						Para recopilar información técnica se utilizó el juicio de expertos, una herramienta del PMBOK que permite obtener y validar información mediante la experiencia de personas con conocimientos específicos.
 					</p>
 
-					<!-- A. Experto informante -->
-					<div class="p-4 rounded-xl bg-white border border-neutral-200 space-y-1.5">
-						<h4 class="text-xs font-bold uppercase tracking-wider text-neutral-900 font-mono">
-							A. Experto informante
-						</h4>
-						<p class="text-xs sm:text-sm text-neutral-700 leading-relaxed">
-							El principal informante fue Wilder, responsable de TI de la sede peruana. Su conocimiento de la infraestructura, los equipos de red y las actividades diarias permitió conocer las condiciones actuales del cuarto de redes.
-						</p>
-					</div>
+					<div class="grid grid-cols-1 lg:grid-cols-3 gap-4">
+						<!-- A. Experto informante -->
+						<div class="p-4 sm:p-5 rounded-xl bg-white border border-neutral-200 space-y-1.5">
+							<h4 class="text-xs font-bold uppercase tracking-wider text-neutral-900 font-mono">
+								A. Experto informante
+							</h4>
+							<p class="text-xs sm:text-sm text-neutral-700 leading-relaxed">
+								El principal informante fue Wilder, responsable de TI de la sede peruana. Su conocimiento de la infraestructura, los equipos de red y las actividades diarias permitió conocer las condiciones actuales del cuarto de redes.
+							</p>
+						</div>
 
-					<!-- B. Recolección de información -->
-					<div class="p-4 rounded-xl bg-white border border-neutral-200 space-y-2">
-						<h4 class="text-xs font-bold uppercase tracking-wider text-neutral-900 font-mono">
-							B. Recolección de información
-						</h4>
-						<p class="text-xs sm:text-sm text-neutral-700 leading-relaxed">
-							La información se obtuvo mediante consultas técnicas y entrevistas semiestructuradas por WhatsApp corporativo. Este método permitió recopilar los siguientes datos:
-						</p>
-						<ul class="list-disc pl-5 space-y-1 text-xs sm:text-sm text-neutral-700">
-							<li>Fotografías del cuarto de redes y del rack de comunicaciones.</li>
-							<li>Información sobre los equipos instalados, como switches Aruba Instant On, paneles de conexión y firewall.</li>
-							<li>Horarios de las operaciones financieras y restricciones para realizar trabajos técnicos.</li>
-							<li>Información sobre el presupuesto disponible y las políticas de seguridad corporativas de la sede de Colombia.</li>
-						</ul>
-					</div>
+						<!-- B. Recolección de información -->
+						<div class="p-4 sm:p-5 rounded-xl bg-white border border-neutral-200 space-y-2">
+							<h4 class="text-xs font-bold uppercase tracking-wider text-neutral-900 font-mono">
+								B. Recolección de información
+							</h4>
+							<p class="text-xs sm:text-sm text-neutral-700 leading-relaxed">
+								La información se obtuvo mediante consultas técnicas y entrevistas semiestructuradas por WhatsApp corporativo. Este método permitió recopilar los siguientes datos:
+							</p>
+							<ul class="list-disc pl-5 space-y-1 text-xs sm:text-sm text-neutral-700">
+								<li>Fotografías del cuarto de redes y del rack de comunicaciones.</li>
+								<li>Información sobre los equipos instalados, como switches Aruba Instant On, paneles de conexión y firewall.</li>
+								<li>Horarios de las operaciones financieras y restricciones para realizar trabajos técnicos.</li>
+								<li>Información sobre el presupuesto disponible y las políticas de seguridad corporativas de la sede de Colombia.</li>
+							</ul>
+						</div>
 
-					<!-- C. Sustento metodológico -->
-					<div class="p-4 rounded-xl bg-white border border-neutral-200 space-y-2">
-						<h4 class="text-xs font-bold uppercase tracking-wider text-neutral-900 font-mono">
-							C. Sustento metodológico
-						</h4>
-						<p class="text-xs sm:text-sm text-neutral-700 leading-relaxed">
-							La información recopilada directamente de Wilder, junto con las fotografías y los datos técnicos de la sede, sirvió como base para elaborar el diagnóstico y clasificar a los interesados.
-						</p>
-						<p class="text-xs sm:text-sm text-neutral-700 leading-relaxed">
-							El uso de consultas y entrevistas permitió obtener información sin interrumpir las actividades de la empresa. Estos datos se utilizaron para identificar los problemas de seguridad física, reconocer las restricciones operativas y definir las necesidades que debe considerar el proyecto.
-						</p>
+						<!-- C. Sustento metodológico -->
+						<div class="p-4 sm:p-5 rounded-xl bg-white border border-neutral-200 space-y-2">
+							<h4 class="text-xs font-bold uppercase tracking-wider text-neutral-900 font-mono">
+								C. Sustento metodológico
+							</h4>
+							<p class="text-xs sm:text-sm text-neutral-700 leading-relaxed">
+								La información recopilada directamente de Wilder, junto con las fotografías y los datos técnicos de la sede, sirvió como base para elaborar el diagnóstico y clasificar a los interesados.
+							</p>
+							<p class="text-xs sm:text-sm text-neutral-700 leading-relaxed">
+								El uso de consultas y entrevistas permitió obtener información sin interrumpir las actividades de la empresa. Estos datos se utilizaron para identificar los problemas de seguridad física, reconocer las restricciones operativas y definir las necesidades que debe considerar el proyecto.
+							</p>
+						</div>
 					</div>
 				</div>
 			</div>
@@ -253,7 +259,7 @@ import DesignThinkingTestear from '../components/DesignThinkingTestear.astro';
 				3. Identificación y clasificación de interesados
 			</h2>
 
-			<p class="text-sm sm:text-base text-neutral-700 mb-6 leading-relaxed">
+			<p class="max-w-4xl text-sm sm:text-base text-neutral-700 mb-6 leading-relaxed">
 				Los interesados son las personas y organizaciones que pueden influir en el proyecto o verse afectadas por su ejecución. Para identificarlos, se utiliza una matriz de poder e interés, que permite definir cómo debe comunicarse el equipo consultor con cada uno.
 			</p>
 
@@ -284,7 +290,7 @@ import DesignThinkingTestear from '../components/DesignThinkingTestear.astro';
 				4. Factores ambientales de la empresa (EEF)
 			</h2>
 
-			<p class="text-sm sm:text-base text-neutral-700 mb-6 leading-relaxed">
+			<p class="max-w-4xl text-sm sm:text-base text-neutral-700 mb-6 leading-relaxed">
 				Los Factores Ambientales Internos (EEF) representan las condiciones organizacionales y operativas que delimitan y condicionan las decisiones técnicas del proyecto:
 			</p>
 
@@ -323,27 +329,36 @@ import DesignThinkingTestear from '../components/DesignThinkingTestear.astro';
 					4.2. Condiciones de infraestructura y restricciones operativas
 				</h3>
 				
-				<div class="space-y-3">
-					<div class="p-4 rounded-xl bg-white border border-neutral-200 text-xs sm:text-sm text-neutral-700">
-						<strong class="text-neutral-900 block mb-1">Distribución Física y Trabajo Híbrido</strong>
+				<div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+					<div class="p-4 sm:p-5 rounded-xl bg-white border border-neutral-200 text-xs sm:text-sm text-neutral-700">
+						<strong class="text-neutral-900 block mb-1.5">Distribución Física y Trabajo Híbrido</strong>
 						<p class="text-neutral-600 leading-relaxed">
 							Oficina centralizada en San Isidro (Lima) con personal comercial y analistas operando mediante conexiones remotas seguras hacia el core web de factoring y Microsoft 365.
 						</p>
 					</div>
 
-					<div class="p-4 rounded-xl bg-white border border-neutral-200 text-xs sm:text-sm text-neutral-700">
-						<strong class="text-neutral-900 block mb-1">Infraestructura y Sistemas de TI</strong>
+					<div class="p-4 sm:p-5 rounded-xl bg-white border border-neutral-200 text-xs sm:text-sm text-neutral-700">
+						<strong class="text-neutral-900 block mb-1.5">Infraestructura y Sistemas de TI</strong>
 						<p class="text-neutral-600 leading-relaxed">
 							Equipamiento local compuesto por switches Aruba, patch panels y firewall perimetral (verificado en las <a href="#sec-1-2" class="text-neutral-900 underline font-medium">evidencias fotográficas de la Sección 1.2</a>). Se identifica la carencia de una bitácora centralizada automatizada para auditorías de acceso al centro de redes.
 						</p>
 					</div>
 
-					<div class="p-4 rounded-xl bg-white border border-neutral-200 text-xs sm:text-sm text-neutral-700">
-						<strong class="text-neutral-900 block mb-1">Restricciones de Ventana Operativa y Presupuesto</strong>
-						<ul class="list-disc pl-5 mt-1 space-y-1 text-neutral-600">
-							<li><strong>Ventana técnica estricta:</strong> Prohibida cualquier intervención en la red durante la franja financiera de <strong>9:00 a 18:00 hrs</strong> (horario de liquidación de facturas). Las labores deben ejecutarse en horario nocturno o fines de semana.</li>
-							<li><strong>Presupuesto local moderado:</strong> Administrado con criterio de austeridad por la Gerencia General (Marco Bravo Mences), exigiendo propuestas de bajo costo y alto impacto en reducción de riesgos.</li>
-							<li><strong>Disponibilidad de TI:</strong> Dotación local limitada a 2 personas, obligando a coordinar actividades sin descuidar el soporte a usuarios.</li>
+					<div class="lg:col-span-2 p-4 sm:p-5 rounded-xl bg-white border border-neutral-200 text-xs sm:text-sm text-neutral-700">
+						<strong class="text-neutral-900 block mb-3">Restricciones de Ventana Operativa y Presupuesto</strong>
+						<ul class="grid grid-cols-1 md:grid-cols-3 gap-3 text-neutral-600">
+							<li class="p-3 rounded-lg bg-neutral-50 border border-neutral-200/70 leading-relaxed">
+								<strong class="text-neutral-900 block mb-1">Ventana técnica estricta</strong>
+								Prohibida cualquier intervención en la red durante la franja financiera de <strong>9:00 a 18:00 hrs</strong> (horario de liquidación de facturas). Las labores deben ejecutarse en horario nocturno o fines de semana.
+							</li>
+							<li class="p-3 rounded-lg bg-neutral-50 border border-neutral-200/70 leading-relaxed">
+								<strong class="text-neutral-900 block mb-1">Presupuesto local moderado</strong>
+								Administrado con criterio de austeridad por la Gerencia General (Marco Bravo Mences), exigiendo propuestas de bajo costo y alto impacto en reducción de riesgos.
+							</li>
+							<li class="p-3 rounded-lg bg-neutral-50 border border-neutral-200/70 leading-relaxed">
+								<strong class="text-neutral-900 block mb-1">Disponibilidad de TI</strong>
+								Dotación local limitada a 2 personas, obligando a coordinar actividades sin descuidar el soporte a usuarios.
+							</li>
 						</ul>
 					</div>
 				</div>
@@ -392,40 +407,40 @@ import DesignThinkingTestear from '../components/DesignThinkingTestear.astro';
 					6.1. Identificación de acciones por medio fundamental
 				</h3>
 
-				<div class="space-y-4 text-neutral-700 leading-relaxed text-sm sm:text-base text-justify">
-					<div class="space-y-1.5">
-						<p>Medio Final 1.1: Instalación de cerraduras electrónicas/biométricas con identificación y registro de usuarios</p>
-						<ul class="list-disc pl-5 space-y-1">
+				<div class="grid grid-cols-1 lg:grid-cols-2 gap-4 text-neutral-700 leading-relaxed text-xs sm:text-sm">
+					<div class="p-4 sm:p-5 rounded-xl bg-white border border-neutral-200 space-y-2">
+						<p class="font-semibold text-neutral-900">Medio Final 1.1: Instalación de cerraduras electrónicas/biométricas con identificación y registro de usuarios</p>
+						<ul class="list-disc pl-5 space-y-1.5">
 							<li>Acción A1.1a <span class="inline-block px-1.5 py-0.5 rounded text-[10px] sm:text-xs font-mono font-medium bg-amber-50 text-amber-700 border border-amber-200 align-middle">Excluyente</span>: Instalación de cerradura digital biométrica autónoma (standalone) con validación por huella dactilar, teclado numérico y registro interno de auditoría descargable vía USB.</li>
 							<li>Acción A1.1b <span class="inline-block px-1.5 py-0.5 rounded text-[10px] sm:text-xs font-mono font-medium bg-amber-50 text-amber-700 border border-amber-200 align-middle">Excluyente</span>: Implementación de sistema de control de acceso IP en red (lector RFID multifactor / biométrico corporativo) gestionado mediante servidor centralizado y licencias corporativas.</li>
 						</ul>
 					</div>
 
-					<div class="space-y-1.5">
-						<p>Medio Final 2.1: Sustitución de bastidores abiertos por gabinetes cerrados y estructurados con llave de seguridad</p>
-						<ul class="list-disc pl-5 space-y-1">
+					<div class="p-4 sm:p-5 rounded-xl bg-white border border-neutral-200 space-y-2">
+						<p class="font-semibold text-neutral-900">Medio Final 2.1: Sustitución de bastidores abiertos por gabinetes cerrados y estructurados con llave de seguridad</p>
+						<ul class="list-disc pl-5 space-y-1.5">
 							<li>Acción A2.1a <span class="inline-block px-1.5 py-0.5 rounded text-[10px] sm:text-xs font-mono font-medium bg-amber-50 text-amber-700 border border-amber-200 align-middle">Excluyente</span>: Adquisición e instalación de gabinete cerrado de piso estándar de 42RU con paneles laterales removibles y cerradura mecánica de seguridad.</li>
 							<li>Acción A2.1b <span class="inline-block px-1.5 py-0.5 rounded text-[10px] sm:text-xs font-mono font-medium bg-amber-50 text-amber-700 border border-amber-200 align-middle">Excluyente</span>: Adquisición y montaje de rack inteligente tipo Enterprise con puertas microperforadas de alto flujo térmico y manijas con cerradura electrónica integrada.</li>
 						</ul>
 					</div>
 
-					<div class="space-y-1.5">
-						<p>Medio Final 1.2: Restricción y custodia formal de llaves y credenciales exclusivamente para el personal autorizado de TI</p>
-						<ul class="list-disc pl-5 space-y-1">
+					<div class="p-4 sm:p-5 rounded-xl bg-white border border-neutral-200 space-y-2">
+						<p class="font-semibold text-neutral-900">Medio Final 1.2: Restricción y custodia formal de llaves y credenciales exclusivamente para el personal autorizado de TI</p>
+						<ul class="list-disc pl-5 space-y-1.5">
 							<li>Acción A3.1 <span class="inline-block px-1.5 py-0.5 rounded text-[10px] sm:text-xs font-mono font-medium bg-blue-50 text-blue-700 border border-blue-200 align-middle">Complementaria</span>: Elaborar la política de seguridad física bajo los controles de la norma ISO/IEC 27001 e instalar un cofre de pared con clave mecánica para la custodia exclusiva de llaves por parte del área de TI.</li>
 						</ul>
 					</div>
 
-					<div class="space-y-1.5">
-						<p>Medio Final 2.2: Canalización, peinado y rotulado adecuado de patch cords y módulos de conectividad</p>
-						<ul class="list-disc pl-5 space-y-1">
+					<div class="p-4 sm:p-5 rounded-xl bg-white border border-neutral-200 space-y-2">
+						<p class="font-semibold text-neutral-900">Medio Final 2.2: Canalización, peinado y rotulado adecuado de patch cords y módulos de conectividad</p>
+						<ul class="list-disc pl-5 space-y-1.5">
 							<li>Acción A3.2 <span class="inline-block px-1.5 py-0.5 rounded text-[10px] sm:text-xs font-mono font-medium bg-blue-50 text-blue-700 border border-blue-200 align-middle">Complementaria</span>: Instalar organizadores horizontales de cableado de 2RU, peinar líneas de conexión y rotular los patch cords certificados bajo la norma ANSI/TIA-606.</li>
 						</ul>
 					</div>
 
-					<div class="space-y-1.5">
-						<p>Medio Final 3.1: Supervisión continua mediante bitácoras de eventos, videovigilancia y sensores de contingencia ambiental</p>
-						<ul class="list-disc pl-5 space-y-1">
+					<div class="lg:col-span-2 p-4 sm:p-5 rounded-xl bg-white border border-neutral-200 space-y-2">
+						<p class="font-semibold text-neutral-900">Medio Final 3.1: Supervisión continua mediante bitácoras de eventos, videovigilancia y sensores de contingencia ambiental</p>
+						<ul class="list-disc pl-5 space-y-1.5">
 							<li>Acción A3.3 <span class="inline-block px-1.5 py-0.5 rounded text-[10px] sm:text-xs font-mono font-medium bg-blue-50 text-blue-700 border border-blue-200 align-middle">Complementaria</span>: Instalar cámara de videovigilancia IP enfocada al gabinete, sensor termohigrómetro de alerta ambiental (temperatura y humedad) y formalizar la bitácora física de registro para personal externo y de limpieza.</li>
 						</ul>
 					</div>
@@ -598,5 +613,6 @@ import DesignThinkingTestear from '../components/DesignThinkingTestear.astro';
 				</figure>
 			</div>
 		</section>
+		</div>
 	</main>
 </Layout>
