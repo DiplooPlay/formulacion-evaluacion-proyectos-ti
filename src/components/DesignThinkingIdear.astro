@@ -1,0 +1,234 @@
+---
+// Etapa 3: Idear — Evaluación de alternativas y Mapa de experiencia del usuario
+const fases = [
+	{ num: '1', nombre: 'Planificar', hace: 'Agenda ventana nocturna.', obj: 'Evitar cortes de 9 a 18 h.', exp: 'Coordinación ágil.', real: 'Permiso previo en edificio.', emocion: 'neutral', mejora: 'Permiso preaprobado.' },
+	{ num: '2', nombre: 'Ingresar', hace: 'Valida huella en puerta.', obj: 'Acceso solo autorizado.', exp: 'Apertura inmediata.', real: 'Log local sin usar red.', emocion: 'feliz', mejora: 'Chequeo de baterías.' },
+	{ num: '3', nombre: 'Intervenir', hace: 'Opera rack 42RU rotulado.', obj: 'Identificar puertos rápido.', exp: 'Equipos protegidos.', real: 'Menor tiempo de soporte.', emocion: 'muy-feliz', mejora: 'Diagrama en puerta.' },
+	{ num: '4', nombre: 'Monitorear', hace: 'Revisa cámara y sensor.', obj: 'Detectar fallas a tiempo.', exp: 'Alertas claras a TI.', real: 'Video 24/7 y alertas.', emocion: 'feliz', mejora: 'Escalamiento nocturno.' },
+	{ num: '5', nombre: 'Cerrar', hace: 'Guarda llave y firma.', obj: 'Dejar trazabilidad total.', exp: 'Cierre en <2 minutos.', real: 'Bitácora aún manual.', emocion: 'neutral', mejora: 'Respaldo con QR.' },
+	{ num: '6', nombre: 'Auditar', hace: 'Descarga USB al CISO.', obj: 'Pasar auditoría sin fallas.', exp: 'Reporte autónomo.', real: 'Exportación USB simple.', emocion: 'feliz', mejora: 'Alerta mensual SGSI.' },
+];
+---
+
+<div class="space-y-8">
+	<!-- Evaluación de alternativas de solución -->
+	<div class="space-y-3">
+		<div class="flex items-center justify-between">
+			<h4 class="text-sm font-semibold text-neutral-900">
+				Evaluación de alternativas de solución
+			</h4>
+			<span class="text-[11px] font-mono uppercase tracking-wider text-neutral-400">
+				Etapa 3 · Idear
+			</span>
+		</div>
+		<p class="text-xs sm:text-sm text-neutral-600 leading-relaxed">
+			Se eligió la alternativa autónoma local por viabilidad rápida, stock inmediato y cero dependencia de red externa.
+		</p>
+
+		<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+			<!-- Alternativa Seleccionada -->
+			<div class="rounded-2xl bg-neutral-900 text-white p-5 sm:p-6 border border-neutral-800 shadow-xs">
+				<div class="flex items-center justify-between gap-2 mb-2">
+					<span class="text-[10px] font-mono uppercase tracking-wider font-semibold text-amber-400">
+						Alternativa seleccionada
+					</span>
+					<span class="px-2 py-0.5 rounded text-[10px] font-mono font-semibold bg-emerald-500/15 text-emerald-300 border border-emerald-400/30">
+						Viable
+					</span>
+				</div>
+				<h5 class="text-base sm:text-lg font-bold text-white mb-3">
+					Adecuación Local Autónoma
+				</h5>
+				<span class="block w-8 h-0.5 bg-amber-500 rounded-full mb-4"></span>
+				<ul class="space-y-2.5 text-xs sm:text-sm text-neutral-300 leading-relaxed">
+					<li>
+						<strong class="text-white">Operación independiente:</strong> Sin licencias ni cambios de VLAN en Chile.
+					</li>
+					<li>
+						<strong class="text-white">Despliegue ágil:</strong> Stock inmediato en Lima (15 a 21 días).
+					</li>
+					<li>
+						<strong class="text-white">Austeridad real:</strong> Menor inversión y cumplimiento ISO 27001.
+					</li>
+				</ul>
+			</div>
+
+			<!-- Alternativa Descartada -->
+			<div class="rounded-2xl bg-neutral-50 text-neutral-800 p-5 sm:p-6 border border-neutral-200 shadow-xs">
+				<div class="flex items-center justify-between gap-2 mb-2">
+					<span class="text-[10px] font-mono uppercase tracking-wider font-semibold text-neutral-500">
+						Alternativa descartada
+					</span>
+					<span class="px-2 py-0.5 rounded text-[10px] font-mono font-semibold bg-neutral-200/70 text-neutral-600 border border-neutral-300">
+						Descartada
+					</span>
+				</div>
+				<h5 class="text-base sm:text-lg font-bold text-neutral-900 mb-3">
+					Solución Enterprise IP
+				</h5>
+				<span class="block w-8 h-0.5 bg-neutral-300 rounded-full mb-4"></span>
+				<ul class="space-y-2.5 text-xs sm:text-sm text-neutral-600 leading-relaxed">
+					<li>
+						<strong class="text-neutral-900">Sobrecosto elevado:</strong> Casi el triple de inversión y licencias.
+					</li>
+					<li>
+						<strong class="text-neutral-900">Dependencia WAN:</strong> Exige integración remota con matriz Chile.
+					</li>
+					<li>
+						<strong class="text-neutral-900">Mayor plazo:</strong> Importación de equipos y trámites largos.
+					</li>
+				</ul>
+			</div>
+		</div>
+	</div>
+
+	<!-- Mapa de experiencia del usuario -->
+	<div class="space-y-3">
+		<div class="flex items-center justify-between">
+			<h4 class="text-sm font-semibold text-neutral-900">
+				Mapa de experiencia del usuario
+			</h4>
+			<span class="text-[11px] font-mono uppercase tracking-wider text-neutral-400">
+				Customer Journey
+			</span>
+		</div>
+
+		<div class="overflow-hidden rounded-xl border border-neutral-200 bg-white shadow-xs">
+			<div class="overflow-x-auto">
+				<table class="w-full min-w-[740px] text-left text-xs border-collapse">
+					<thead>
+						<tr class="bg-neutral-900 text-white font-mono text-[11px]">
+							<th class="p-3 w-28 uppercase tracking-wider border-r border-neutral-800">Fases</th>
+							{fases.map((f) => (
+								<th class="p-3 text-center font-semibold border-r border-neutral-800 last:border-r-0">
+									{f.num}. {f.nombre}
+								</th>
+							))}
+						</tr>
+					</thead>
+					<tbody class="divide-y divide-neutral-200 text-neutral-700 leading-snug">
+						<!-- Lo que hace -->
+						<tr>
+							<td class="p-3 bg-neutral-900 text-white font-semibold align-middle border-r border-neutral-800">
+								Lo que hace
+							</td>
+							{fases.map((f, idx) => (
+								<td class="p-3 text-center align-top border-r border-neutral-100 last:border-r-0">
+									<div class="flex justify-center mb-1.5 text-neutral-700">
+										{idx === 0 && (
+											<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+												<rect x="3" y="4" width="18" height="18" rx="2" /><path d="M16 2v4M8 2v4M3 10h18" />
+											</svg>
+										)}
+										{idx === 1 && (
+											<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+												<path d="M12 10a2 2 0 0 0-2 2c0 1.02-.1 2.51-.26 4" /><path d="M14 13.12c0 2.38 0 6.38-1 8.88" /><path d="M17.29 21.02c.12-.6.43-2.3.5-3.02" /><path d="M2 12a10 10 0 0 1 18-6" /><path d="M2 16h.01" /><path d="M21.8 16c.2-2 .131-5.354 0-6" /><path d="M5 19.5C5.5 18 6 15 6 12a6 6 0 0 1 .34-2" /><path d="M8.65 22c.21-.66.45-1.32.57-2" /><path d="M9 6.8a6 6 0 0 1 9 5.2v2" />
+											</svg>
+										)}
+										{idx === 2 && (
+											<svg class="w-4 h-4 text-amber-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+												<rect x="2" y="3" width="20" height="7" rx="1" /><rect x="2" y="14" width="20" height="7" rx="1" /><path d="M6 6h.01M6 17h.01" />
+											</svg>
+										)}
+										{idx === 3 && (
+											<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+												<path d="m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5" /><rect x="2" y="6" width="14" height="12" rx="2" />
+											</svg>
+										)}
+										{idx === 4 && (
+											<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+												<circle cx="7.5" cy="15.5" r="5.5" /><path d="m21 2-9.6 9.6" /><path d="m15.5 7.5 3 3L22 7l-3-3" />
+											</svg>
+										)}
+										{idx === 5 && (
+											<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+												<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" /><path d="M14 2v6h6" /><path d="m9 15 2 2 4-4" />
+											</svg>
+										)}
+									</div>
+									<span>{f.hace}</span>
+								</td>
+							))}
+						</tr>
+
+						<!-- Objetivos -->
+						<tr class="bg-neutral-50/40">
+							<td class="p-3 bg-neutral-900 text-white font-semibold align-middle border-r border-neutral-800">
+								Objetivos
+							</td>
+							{fases.map((f) => (
+								<td class="p-3 align-middle border-r border-neutral-100 last:border-r-0">
+									{f.obj}
+								</td>
+							))}
+						</tr>
+
+						<!-- Expectativas -->
+						<tr>
+							<td class="p-3 bg-neutral-900 text-white font-semibold align-middle border-r border-neutral-800">
+								Expectativas
+							</td>
+							{fases.map((f) => (
+								<td class="p-3 align-middle border-r border-neutral-100 last:border-r-0">
+									{f.exp}
+								</td>
+							))}
+						</tr>
+
+						<!-- Realidad -->
+						<tr class="bg-neutral-50/40">
+							<td class="p-3 bg-neutral-900 text-white font-semibold align-middle border-r border-neutral-800">
+								Realidad
+							</td>
+							{fases.map((f) => (
+								<td class="p-3 align-middle border-r border-neutral-100 last:border-r-0">
+									{f.real}
+								</td>
+							))}
+						</tr>
+
+						<!-- Emociones -->
+						<tr>
+							<td class="p-3 bg-neutral-900 text-white font-semibold align-middle border-r border-neutral-800">
+								Emociones
+							</td>
+							{fases.map((f) => (
+								<td class="p-3 text-center align-middle border-r border-neutral-100 last:border-r-0">
+									<div class="flex justify-center">
+										{f.emocion === 'neutral' && (
+											<svg class="w-6 h-6 text-neutral-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Neutral">
+												<circle cx="12" cy="12" r="10" /><line x1="8" y1="15" x2="16" y2="15" /><line x1="9" y1="9" x2="9.01" y2="9" /><line x1="15" y1="9" x2="15.01" y2="9" />
+											</svg>
+										)}
+										{f.emocion === 'feliz' && (
+											<svg class="w-6 h-6 text-emerald-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Satisfecho">
+												<circle cx="12" cy="12" r="10" /><path d="M8 14s1.5 2 4 2 4-2 4-2" /><line x1="9" y1="9" x2="9.01" y2="9" /><line x1="15" y1="9" x2="15.01" y2="9" />
+											</svg>
+										)}
+										{f.emocion === 'muy-feliz' && (
+											<svg class="w-6 h-6 text-amber-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="Muy satisfecho">
+												<circle cx="12" cy="12" r="10" /><path d="M8 14s1.5 2.5 4 2.5 4-2.5 4-2.5" /><path d="M8 10c.5-1 1.5-1 2 0" /><path d="M14 10c.5-1 1.5-1 2 0" />
+											</svg>
+										)}
+									</div>
+								</td>
+							))}
+						</tr>
+
+						<!-- Mejoras -->
+						<tr class="bg-amber-50/70">
+							<td class="p-3 bg-neutral-900 text-white font-semibold align-middle border-r border-neutral-800">
+								Mejoras
+							</td>
+							{fases.map((f) => (
+								<td class="p-3 text-amber-900 font-medium align-middle border-r border-amber-200/60 last:border-r-0">
+									{f.mejora}
+								</td>
+							))}
+						</tr>
+					</tbody>
+				</table>
+			</div>
+		</div>
+	</div>
+</div>

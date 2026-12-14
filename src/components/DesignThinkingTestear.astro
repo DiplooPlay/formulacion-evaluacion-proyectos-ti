@@ -1,0 +1,126 @@
+---
+// Etapa 5: Testear e iterar — Encuesta de validación y líneas base
+const criteriosValidacion = [
+	{ label: 'Continuidad del factoring (ventana nocturna)', score: 4.9, highlight: false },
+	{ label: 'Mitigación de riesgos físicos detectados', score: 4.8, highlight: false },
+	{ label: 'Justificación de inversión (S/ 6,900)', score: 4.7, highlight: false },
+	{ label: 'Cumplimiento de norma ISO/IEC 27001', score: 4.6, highlight: false },
+	{ label: 'Operación práctica para equipo de 2 personas', score: 4.3, highlight: true },
+];
+---
+
+<div class="space-y-8">
+	<!-- Encuesta de validación (n = 8) -->
+	<div class="space-y-3">
+		<div class="flex items-center justify-between">
+			<h4 class="text-sm font-semibold text-neutral-900">
+				Encuesta de validación (n = 8)
+			</h4>
+			<span class="text-[11px] font-mono uppercase tracking-wider text-neutral-400">
+				Etapa 5 · Testear o evaluar
+			</span>
+		</div>
+
+		<div class="rounded-2xl border border-neutral-200 bg-white p-5 sm:p-6 shadow-xs space-y-5">
+			<!-- Cabecera de resultado global -->
+			<div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 pb-4 border-b border-neutral-100">
+				<div class="text-xs sm:text-sm text-neutral-600">
+					Evaluación del prototipo y propuesta técnica con actores clave del proyecto.
+				</div>
+				<div class="sm:text-right shrink-0">
+					<div class="text-2xl font-bold font-mono text-amber-600 leading-none">
+						4.66 <span class="text-neutral-400 text-base">/ 5.0</span>
+					</div>
+					<div class="text-[11px] font-medium text-neutral-600 mt-1">
+						95% de aprobación global
+					</div>
+				</div>
+			</div>
+
+			<!-- Barras de puntuación -->
+			<div class="space-y-3.5">
+				{criteriosValidacion.map((c) => {
+					const pct = Math.round((c.score / 5) * 100);
+					return (
+						<div class="grid grid-cols-1 sm:grid-cols-12 items-center gap-2 sm:gap-4">
+							<div class="sm:col-span-5 text-xs sm:text-sm text-neutral-800 font-medium leading-snug">
+								{c.label}
+							</div>
+							<div class="sm:col-span-6">
+								<div class="w-full h-3.5 rounded-md bg-neutral-100 overflow-hidden border border-neutral-200/70">
+									<div
+										class={`h-full rounded-md ${c.highlight ? 'bg-amber-600' : 'bg-neutral-900'}`}
+										style={`width: ${pct}%`}
+									></div>
+								</div>
+							</div>
+							<div class={`sm:col-span-1 text-right font-mono text-xs sm:text-sm font-bold ${c.highlight ? 'text-amber-600' : 'text-neutral-900'}`}>
+								{c.score.toFixed(1)} / 5
+							</div>
+						</div>
+					);
+				})}
+			</div>
+		</div>
+	</div>
+
+	<!-- Ajustes e integración a líneas base -->
+	<div class="space-y-3">
+		<div class="flex items-center justify-between">
+			<h4 class="text-sm font-semibold text-neutral-900">
+				Ajustes e integración a líneas base
+			</h4>
+			<span class="text-[11px] font-mono uppercase tracking-wider text-neutral-400">
+				Iteración y continuidad
+			</span>
+		</div>
+
+		<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+			<!-- Ajustes incorporados -->
+			<div class="rounded-2xl border border-neutral-200 bg-white p-5 sm:p-6 shadow-xs">
+				<div class="flex items-center gap-2 mb-4">
+					<span class="w-6 h-6 rounded-md bg-amber-50 border border-amber-200 flex items-center justify-center text-amber-700 shrink-0">
+						<svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+							<path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" /><path d="M3 3v5h5" /><path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16" /><path d="M16 16h5v5" />
+						</svg>
+					</span>
+					<h5 class="text-sm font-bold text-amber-700">Ajustes incorporados</h5>
+				</div>
+				<ul class="space-y-2.5 text-xs sm:text-sm text-neutral-700 leading-relaxed">
+					<li>
+						<strong class="text-neutral-900">Log USB mensual:</strong> Descarga obligatoria al SGSI (CISO).
+					</li>
+					<li>
+						<strong class="text-neutral-900">Llave de respaldo:</strong> Sobre lacrado en Gerencia (Wilder).
+					</li>
+					<li>
+						<strong class="text-neutral-900">Aviso 48 horas:</strong> Pruebas antes de 8:00 AM (Operaciones).
+					</li>
+				</ul>
+			</div>
+
+			<!-- Tres líneas base -->
+			<div class="rounded-2xl bg-neutral-900 text-white p-5 sm:p-6 border border-neutral-800 shadow-xs">
+				<div class="flex items-center gap-2 mb-4">
+					<span class="w-6 h-6 rounded-md bg-amber-500/15 border border-amber-400/30 flex items-center justify-center text-amber-400 shrink-0">
+						<svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+							<path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z" /><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65" /><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65" />
+						</svg>
+					</span>
+					<h5 class="text-sm font-bold text-amber-400">Tres líneas base</h5>
+				</div>
+				<ul class="space-y-2.5 text-xs sm:text-sm text-neutral-300 leading-relaxed">
+					<li>
+						<strong class="text-white">Alcance:</strong> 5 entregables validados por CISO.
+					</li>
+					<li>
+						<strong class="text-white">Cronograma:</strong> 15 a 21 días; corte nocturno único.
+					</li>
+					<li>
+						<strong class="text-white">Costos (CAPEX):</strong> S/ 6,900; ahorro de S/ 11,750.
+					</li>
+				</ul>
+			</div>
+		</div>
+	</div>
+</div>

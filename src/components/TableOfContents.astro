@@ -32,7 +32,13 @@ const defaultSections: SectionItem[] = [
 	{ id: "sec-7-1", num: "7.1", title: "Análisis costo-beneficio y costo-efectividad" },
 	{ id: "sec-7-2", num: "7.2", title: "Evaluación de alternativas y justificación" },
 	{ id: "sec-8", num: "8", title: "EDT" },
-	{ id: "sec-9", num: "9", title: "Evidencias" },
+	{ id: "sec-9", num: "9", title: "Aplicando Design thinking" },
+	{ id: "sec-9-1", num: "9.1", title: "Empatizar: Buyer Persona y Mapa de Empatía" },
+	{ id: "sec-9-2", num: "9.2", title: "Definir: Diagrama de afinidad y problema" },
+	{ id: "sec-9-3", num: "9.3", title: "Idear: Alternativas y experiencia del usuario" },
+	{ id: "sec-9-4", num: "9.4", title: "Prototipar: Prototipo 3D y componentes" },
+	{ id: "sec-9-5", num: "9.5", title: "Testear e iterar: Validación y líneas base" },
+	{ id: "sec-10", num: "10", title: "Evidencias" },
 ];
 
 const { sections = defaultSections } = Astro.props;
@@ -41,7 +47,7 @@ const { sections = defaultSections } = Astro.props;
 <nav id="indice" class="my-8 p-5 bg-neutral-50 rounded-xl border border-neutral-200 text-neutral-800">
 	<div class="flex items-center justify-between mb-3 pb-2 border-b border-neutral-200">
 		<span class="text-xs font-semibold uppercase tracking-wider text-neutral-700">Índice del Documento</span>
-		<span class="text-xs font-mono text-neutral-400">9 Secciones Clave</span>
+		<span class="text-xs font-mono text-neutral-400">10 Secciones Clave</span>
 	</div>
 	<div class="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-1.5 text-xs">
 		{sections.map((s) => (

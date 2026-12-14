@@ -1,0 +1,337 @@
+---
+// Etapa 4: Prototipar — Prototipo visual 3D del cuarto y componentes integrados
+const componentes = [
+	{
+		comp: '1. Cerradura biométrica',
+		enfoque: 'Control de acceso',
+		funcion: 'Restringe ingreso por huella/PIN con registro descargable por USB.',
+	},
+	{
+		comp: '2. Gabinete 42RU + cableado',
+		enfoque: 'Seguridad física',
+		funcion: 'Confina switches y firewall bajo llave con cableado peinado y rotulado.',
+	},
+	{
+		comp: '3. Cámara IP dedicada',
+		enfoque: 'Videovigilancia',
+		funcion: 'Monitorea 24/7 la puerta y el frente del gabinete solo para TI.',
+	},
+	{
+		comp: '4. Sensor termohigrómetro',
+		enfoque: 'Continuidad',
+		funcion: 'Supervisa temperatura y humedad con alertas tempranas al líder de TI.',
+	},
+	{
+		comp: '5. Cofre de llaves y bitácora',
+		enfoque: 'Gobernanza',
+		funcion: 'Custodia exclusiva de llaves del rack y registro formal de visitas.',
+	},
+];
+---
+
+<div class="space-y-8">
+	<!-- Prototipo visual 3D del cuarto -->
+	<div class="space-y-3">
+		<div class="flex items-center justify-between">
+			<h4 class="text-sm font-semibold text-neutral-900">
+				Prototipo visual 3D del cuarto
+			</h4>
+			<span class="text-[11px] font-mono uppercase tracking-wider text-neutral-400">
+				Etapa 4 · Prototipar
+			</span>
+		</div>
+
+		<!-- Puntos clave del prototipo -->
+		<div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+			<div class="rounded-xl border border-neutral-200 bg-white p-3.5 shadow-xs">
+				<div class="text-xs font-bold text-neutral-900 mb-0.5">5 controles</div>
+				<div class="text-xs text-neutral-600 leading-relaxed">Alineados al estándar ISO 27001.</div>
+			</div>
+			<div class="rounded-xl border border-neutral-200 bg-white p-3.5 shadow-xs">
+				<div class="text-xs font-bold text-neutral-900 mb-0.5">Validación previa</div>
+				<div class="text-xs text-neutral-600 leading-relaxed">Aprueba ubicación física antes de comprar.</div>
+			</div>
+			<div class="rounded-xl border border-neutral-200 bg-white p-3.5 shadow-xs">
+				<div class="text-xs font-bold text-neutral-900 mb-0.5">Ventana única</div>
+				<div class="text-xs text-neutral-600 leading-relaxed">Migración nocturna sin impacto comercial.</div>
+			</div>
+		</div>
+
+		<!-- Diagrama Isométrico 3D en SVG -->
+		<div class="rounded-2xl border border-neutral-200 bg-white p-4 sm:p-5 shadow-xs overflow-x-auto">
+			<div class="min-w-[760px]">
+				<svg
+					viewBox="0 0 880 480"
+					class="w-full h-auto block select-none"
+					xmlns="http://www.w3.org/2000/svg"
+				>
+					<defs>
+						<marker id="dot-proto" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="5" markerHeight="5">
+							<circle cx="4" cy="4" r="3" fill="#171717" />
+						</marker>
+					</defs>
+
+					<!-- Fondo sutil del lienzo -->
+					<rect x="0" y="0" width="880" height="480" rx="12" fill="#FAFAFA" />
+
+					<!-- Título del diagrama -->
+					<text x="440" y="30" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#171717" letter-spacing="0.02em">
+						ADECUACIÓN FÍSICA Y CONTROL DE ACCESO - CUARTO DE REDES
+					</text>
+					<text x="440" y="48" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" fill="#525252">
+						Sede Lima • Modelo de Adecuación y Seguridad Física (ISO/IEC 27001)
+					</text>
+
+					<!-- ================================================= -->
+					<!-- ARQUITECTURA ISOMÉTRICA DEL CUARTO                -->
+					<!-- ================================================= -->
+					<!-- Piso técnico elevado -->
+					<polygon points="440,240 615,340 440,440 265,340" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.5" />
+
+					<!-- Grilla de baldosas del piso técnico -->
+					<g stroke="#CBD5E1" stroke-width="0.8" opacity="0.85">
+						<line x1="308.75" y1="315" x2="483.75" y2="415" />
+						<line x1="352.5" y1="290" x2="527.5" y2="390" />
+						<line x1="396.25" y1="265" x2="571.25" y2="365" />
+						<line x1="483.75" y1="265" x2="308.75" y2="365" />
+						<line x1="527.5" y1="290" x2="352.5" y2="390" />
+						<line x1="571.25" y1="315" x2="396.25" y2="415" />
+					</g>
+
+					<!-- Rejilla de ventilación en piso técnico -->
+					<polygon points="440,365 468,381 440,397 412,381" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1" />
+					<g stroke="#94A3B8" stroke-width="0.8">
+						<line x1="421" y1="376" x2="449" y2="392" />
+						<line x1="428" y1="372" x2="456" y2="388" />
+						<line x1="434" y1="368" x2="462" y2="384" />
+					</g>
+
+					<!-- Pared izquierda -->
+					<polygon points="265,175 440,75 440,240 265,340" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" />
+					<!-- Zócalo pared izquierda -->
+					<polygon points="265,332 440,232 440,240 265,340" fill="#E2E8F0" />
+
+					<!-- Pared derecha -->
+					<polygon points="440,75 615,175 615,340 440,240" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5" />
+					<!-- Zócalo pared derecha -->
+					<polygon points="440,232 615,332 615,340 440,240" fill="#E2E8F0" />
+
+					<!-- Borde superior grueso de muros (corte 3D) -->
+					<polyline points="265,175 440,75 615,175" fill="none" stroke="#94A3B8" stroke-width="2.5" stroke-linejoin="round" />
+
+					<!-- Panel eléctrico y extintor CO2 al fondo izquierdo -->
+					<g id="proto-panel-extintor">
+						<!-- Tablero eléctrico -->
+						<polygon points="396,156 416,145 416,184 396,195" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1" />
+						<polygon points="402,163 410,159 410,167 402,171" fill="#F59E0B" opacity="0.85" />
+						<!-- Extintor CO2 -->
+						<rect x="421" y="198" width="9" height="24" rx="3" fill="#B91C1C" />
+						<rect x="423" y="193" width="5" height="5" fill="#171717" />
+						<path d="M427 195 L433 200 L432 208" fill="none" stroke="#171717" stroke-width="1.4" stroke-linecap="round" />
+					</g>
+
+					<!-- Bandejas portacables superiores (Eléctrica + Datos) -->
+					<g id="proto-bandejas">
+						<!-- Bandeja datos (Ámbar) pared izquierda -> derecha -> bajante al rack -->
+						<polyline points="274,196 440,101 560,170 560,185" fill="none" stroke="#D97706" stroke-width="4" stroke-linejoin="round" opacity="0.85" />
+						<polyline points="274,196 440,101 560,170" fill="none" stroke="#FBBF24" stroke-width="1.4" stroke-dasharray="4 3" />
+						<!-- Bandeja paralela (Slate) -->
+						<polyline points="274,205 440,110 548,172" fill="none" stroke="#64748B" stroke-width="2.5" stroke-linejoin="round" opacity="0.7" />
+					</g>
+
+					<!-- Puerta de acceso del Cuarto de Redes (Pared Izquierda) -->
+					<g id="proto-puerta">
+						<!-- Marco -->
+						<polygon points="315,184 373,151 373,278 315,311" fill="#E2E8F0" stroke="#64748B" stroke-width="1.5" />
+						<!-- Hoja de puerta -->
+						<polygon points="319,187 369,158 369,276 319,305" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1" />
+						<!-- Letrero en puerta -->
+						<polygon points="331,208 358,193 358,214 331,229" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9" />
+						<text x="344" y="213" text-anchor="middle" font-family="ui-monospace, monospace" font-size="4.8" font-weight="700" fill="#334155" transform="skewY(-30) translate(0, 198)">
+							ISO 27001
+						</text>
+						<!-- Manija -->
+						<line x1="324" y1="246" x2="331" y2="242" stroke="#171717" stroke-width="2" stroke-linecap="round" />
+
+						<!-- CONTROL 1: Cerradura biométrica autónoma (A.7.2) -->
+						<polygon points="301,236 311,230 311,250 301,256" fill="#171717" stroke="#0F172A" stroke-width="1" />
+						<circle cx="306" cy="240" r="2.1" fill="#10B981" />
+						<rect x="303.5" y="244" width="5" height="5" rx="1" fill="#334155" />
+					</g>
+
+					<!-- CONTROL 5: Cofre de llaves y bitácora física (Pared Izquierda) -->
+					<g id="proto-cofre-bitacora">
+						<!-- Cofre metálico -->
+						<polygon points="278,225 294,216 294,236 278,245" fill="#334155" stroke="#171717" stroke-width="1" />
+						<circle cx="289" cy="229" r="1.4" fill="#F59E0B" />
+						<!-- Repisa con bitácora física -->
+						<polygon points="272,265 296,251 306,257 282,271" fill="#CBD5E1" stroke="#64748B" stroke-width="1" />
+						<polygon points="278,261 294,252 300,256 284,265" fill="#FFFFFF" stroke="#94A3B8" stroke-width="0.8" />
+					</g>
+
+					<!-- CONTROL 2: Gabinete cerrado 42RU con llave (A.7.1) -->
+					<g id="proto-gabinete-42ru">
+						<!-- Techo del gabinete -->
+						<polygon points="485,172 528,147 572,172 529,197" fill="#334155" stroke="#0F172A" stroke-width="1.2" />
+						<!-- Cara lateral derecha (profundidad) -->
+						<polygon points="529,197 572,172 572,302 529,327" fill="#1E293B" stroke="#0F172A" stroke-width="1.2" />
+						<!-- Cara frontal (hacia el usuario / izquierda) -->
+						<polygon points="485,172 529,197 529,327 485,302" fill="#0F172A" stroke="#1E293B" stroke-width="1.2" />
+						<!-- Puerta frontal microperforada/vidrio -->
+						<polygon points="490,180 524,199 524,319 490,300" fill="#1E293B" stroke="#475569" stroke-width="0.9" />
+
+						<!-- Equipos internos visibles (Switches Aruba, Patch Panels, Firewall) -->
+						<g opacity="0.95">
+							<polygon points="494,192 520,207 520,217 494,202" fill="#334155" stroke="#64748B" stroke-width="0.6" />
+							<circle cx="498" cy="199" r="1.3" fill="#10B981" />
+							<circle cx="502" cy="201" r="1.3" fill="#10B981" />
+
+							<polygon points="494,210 520,225 520,235 494,220" fill="#334155" stroke="#64748B" stroke-width="0.6" />
+							<circle cx="498" cy="217" r="1.3" fill="#F59E0B" />
+							<circle cx="502" cy="219" r="1.3" fill="#10B981" />
+
+							<polygon points="494,228 520,243 520,255 494,240" fill="#475569" stroke="#94A3B8" stroke-width="0.6" />
+							<line x1="497" y1="236" x2="517" y2="247" stroke="#F59E0B" stroke-width="1" />
+
+							<polygon points="494,250 520,265 520,280 494,265" fill="#334155" stroke="#64748B" stroke-width="0.6" />
+							<circle cx="498" cy="259" r="1.3" fill="#10B981" />
+						</g>
+
+						<!-- Cilindro de llave en la puerta del gabinete -->
+						<circle cx="520" cy="260" r="2.5" fill="#F59E0B" stroke="#171717" stroke-width="0.8" />
+					</g>
+
+					<!-- Unidad de aire acondicionado / rejilla superior pared derecha -->
+					<polygon points="502,130 538,150 538,162 502,142" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1" />
+
+					<!-- CONTROL 3: Cámara IP de videovigilancia -->
+					<g id="proto-camara-ip">
+						<!-- Base en pared derecha superior -->
+						<circle cx="585" cy="184" r="5" fill="#334155" />
+						<!-- Cuerpo cámara -->
+						<path d="M585 184 L571 193 L577 200 L590 190 Z" fill="#171717" stroke="#0F172A" stroke-width="1" />
+						<circle cx="574" cy="196" r="2.2" fill="#10B981" />
+						<!-- Cono sutil de cobertura -->
+						<polygon points="572,197 485,245 505,275" fill="#10B981" opacity="0.06" />
+					</g>
+
+					<!-- CONTROL 4: Sensor termohigrómetro ambiental -->
+					<g id="proto-sensor-ambiental">
+						<polygon points="582,226 598,235 598,258 582,249" fill="#FFFFFF" stroke="#475569" stroke-width="1.2" />
+						<polygon points="585,231 595,237 595,246 585,240" fill="#ECFDF5" stroke="#10B981" stroke-width="0.7" />
+						<circle cx="590" cy="251" r="1.3" fill="#059669" />
+					</g>
+
+					<!-- ================================================= -->
+					<!-- LÍNEAS Y ETIQUETAS CALLOUT (ESTILO DEL PROYECTO)  -->
+					<!-- ================================================= -->
+					<g stroke="#171717" stroke-width="1.25" fill="none">
+						<!-- 1. Cerradura biométrica -->
+						<polyline points="301,243 245,222 212,222" marker-start="url(#dot-proto)" />
+						<!-- 5. Cofre y bitácora -->
+						<polyline points="278,255 245,286 212,286" marker-start="url(#dot-proto)" />
+						<!-- 3. Cámara IP -->
+						<polyline points="590,185 636,162 664,162" marker-start="url(#dot-proto)" />
+						<!-- 4. Sensor termohigrómetro -->
+						<polyline points="598,242 636,242 664,242" marker-start="url(#dot-proto)" />
+						<!-- 2. Gabinete 42RU -->
+						<polyline points="556,310 618,365 654,365" marker-start="url(#dot-proto)" />
+					</g>
+
+					<!-- Pill 1: Cerradura biométrica -->
+					<g>
+						<rect x="24" y="198" width="188" height="48" rx="9" fill="#171717" />
+						<foreignObject x="24" y="198" width="188" height="48">
+							<div xmlns="http://www.w3.org/1999/xhtml" style="height: 100%; display: flex; align-items: center; justify-content: center; text-align: center; padding: 4px 10px; box-sizing: border-box; font-family: ui-sans-serif, system-ui, sans-serif; color: #FFFFFF; font-size: 11px; font-weight: 600; line-height: 1.3;">
+								1. Cerradura biométrica autónoma (A.7.2)
+							</div>
+						</foreignObject>
+					</g>
+
+					<!-- Pill 5: Cofre de llaves y bitácora -->
+					<g>
+						<rect x="24" y="264" width="188" height="44" rx="9" fill="#171717" />
+						<foreignObject x="24" y="264" width="188" height="44">
+							<div xmlns="http://www.w3.org/1999/xhtml" style="height: 100%; display: flex; align-items: center; justify-content: center; text-align: center; padding: 4px 10px; box-sizing: border-box; font-family: ui-sans-serif, system-ui, sans-serif; color: #FFFFFF; font-size: 11px; font-weight: 600; line-height: 1.3;">
+								5. Cofre de llaves y bitácora física
+							</div>
+						</foreignObject>
+					</g>
+
+					<!-- Pill 3: Cámara IP -->
+					<g>
+						<rect x="664" y="140" width="192" height="44" rx="9" fill="#171717" />
+						<foreignObject x="664" y="140" width="192" height="44">
+							<div xmlns="http://www.w3.org/1999/xhtml" style="height: 100%; display: flex; align-items: center; justify-content: center; text-align: center; padding: 4px 10px; box-sizing: border-box; font-family: ui-sans-serif, system-ui, sans-serif; color: #FFFFFF; font-size: 11px; font-weight: 600; line-height: 1.3;">
+								3. Cámara IP de videovigilancia
+							</div>
+						</foreignObject>
+					</g>
+
+					<!-- Pill 4: Sensor termohigrómetro -->
+					<g>
+						<rect x="664" y="220" width="192" height="44" rx="9" fill="#171717" />
+						<foreignObject x="664" y="220" width="192" height="44">
+							<div xmlns="http://www.w3.org/1999/xhtml" style="height: 100%; display: flex; align-items: center; justify-content: center; text-align: center; padding: 4px 10px; box-sizing: border-box; font-family: ui-sans-serif, system-ui, sans-serif; color: #FFFFFF; font-size: 11px; font-weight: 600; line-height: 1.3;">
+								4. Sensor termohigrómetro ambiental
+							</div>
+						</foreignObject>
+					</g>
+
+					<!-- Pill 2: Gabinete 42RU -->
+					<g>
+						<rect x="654" y="343" width="202" height="46" rx="9" fill="#171717" />
+						<foreignObject x="654" y="343" width="202" height="46">
+							<div xmlns="http://www.w3.org/1999/xhtml" style="height: 100%; display: flex; align-items: center; justify-content: center; text-align: center; padding: 4px 10px; box-sizing: border-box; font-family: ui-sans-serif, system-ui, sans-serif; color: #FFFFFF; font-size: 11px; font-weight: 600; line-height: 1.3;">
+								2. Gabinete cerrado 42RU con llave (A.7.1)
+							</div>
+						</foreignObject>
+					</g>
+				</svg>
+			</div>
+		</div>
+	</div>
+
+	<!-- Tabla: Componentes integrados en el prototipo -->
+	<div class="space-y-3">
+		<div class="flex items-center justify-between">
+			<h4 class="text-sm font-semibold text-neutral-900">
+				Componentes integrados en el prototipo
+			</h4>
+			<span class="text-[11px] font-mono uppercase tracking-wider text-neutral-400">
+				5 Entregables ISO 27001
+			</span>
+		</div>
+
+		<div class="overflow-hidden rounded-xl border border-neutral-200 bg-white shadow-xs">
+			<div class="overflow-x-auto">
+				<table class="w-full text-left text-xs border-collapse">
+					<thead>
+						<tr class="bg-neutral-900 text-white font-mono text-[11px]">
+							<th class="p-3.5 min-w-[190px]">Componente</th>
+							<th class="p-3.5 min-w-[140px]">Enfoque</th>
+							<th class="p-3.5 min-w-[280px]">Función principal en la operación</th>
+						</tr>
+					</thead>
+					<tbody class="divide-y divide-neutral-200 text-neutral-700 leading-relaxed">
+						{componentes.map((item) => (
+							<tr class="hover:bg-neutral-50/70 transition-colors">
+								<td class="p-3.5 font-semibold text-neutral-900 align-top">
+									{item.comp}
+								</td>
+								<td class="p-3.5 text-neutral-600 align-top">
+									<span class="inline-block px-2 py-0.5 rounded bg-neutral-100 border border-neutral-200 font-mono text-[11px] text-neutral-700">
+										{item.enfoque}
+									</span>
+								</td>
+								<td class="p-3.5 text-neutral-700 align-top">
+									{item.funcion}
+								</td>
+							</tr>
+						))}
+					</tbody>
+				</table>
+			</div>
+		</div>
+	</div>
+</div>

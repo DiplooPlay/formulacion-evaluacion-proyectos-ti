@@ -12,7 +12,13 @@ import CriteriosSeleccionTable from '../components/CriteriosSeleccionTable.astro
 import CostoEfectividadTable from '../components/CostoEfectividadTable.astro';
 import EdtViewer from '../components/EdtViewer.astro';
 import ActividadesTabs from '../components/ActividadesTabs.astro';
+import RutaCriticaViewer from '../components/RutaCriticaViewer.astro';
 import GanttViewer from '../components/GanttViewer.astro';
+import DesignThinkingEmpatizar from '../components/DesignThinkingEmpatizar.astro';
+import DesignThinkingDefinir from '../components/DesignThinkingDefinir.astro';
+import DesignThinkingIdear from '../components/DesignThinkingIdear.astro';
+import DesignThinkingPrototipar from '../components/DesignThinkingPrototipar.astro';
+import DesignThinkingTestear from '../components/DesignThinkingTestear.astro';
 ---
 
 <Layout
@@ -473,15 +479,70 @@ import GanttViewer from '../components/GanttViewer.astro';
 			</h2>
 			<EdtViewer />
 			<ActividadesTabs />
+			<RutaCriticaViewer />
 			<GanttViewer />
 		</section>
 
 		<!-- ========================================== -->
-		<!-- SECCIÓN 9: EVIDENCIAS                      -->
+		<!-- SECCIÓN 9: APLICANDO DESIGN THINKING       -->
 		<!-- ========================================== -->
 		<section id="sec-9" class="my-12 scroll-mt-16">
 			<h2 class="text-xl sm:text-2xl font-serif font-bold text-neutral-900 mb-6 pb-2 border-b border-neutral-200">
-				9. Evidencias
+				9. Aplicando Design thinking
+			</h2>
+
+			<!-- 9.1 Empatizar -->
+			<div id="sec-9-1" class="mb-10 scroll-mt-20">
+				<h3 class="text-base sm:text-lg font-bold text-neutral-900 mb-4 flex items-center gap-2">
+					<span class="w-1.5 h-4 bg-neutral-900 rounded-full inline-block"></span>
+					9.1. Empatizar: Buyer Persona y Mapa de Empatía
+				</h3>
+				<DesignThinkingEmpatizar />
+			</div>
+
+			<!-- 9.2 Definir -->
+			<div id="sec-9-2" class="mb-10 scroll-mt-20">
+				<h3 class="text-base sm:text-lg font-bold text-neutral-900 mb-4 flex items-center gap-2">
+					<span class="w-1.5 h-4 bg-neutral-900 rounded-full inline-block"></span>
+					9.2. Definir: Diagrama de afinidad y problema
+				</h3>
+				<DesignThinkingDefinir />
+			</div>
+
+			<!-- 9.3 Idear -->
+			<div id="sec-9-3" class="mb-10 scroll-mt-20">
+				<h3 class="text-base sm:text-lg font-bold text-neutral-900 mb-4 flex items-center gap-2">
+					<span class="w-1.5 h-4 bg-neutral-900 rounded-full inline-block"></span>
+					9.3. Idear: Alternativas de solución y experiencia del usuario
+				</h3>
+				<DesignThinkingIdear />
+			</div>
+
+			<!-- 9.4 Prototipar -->
+			<div id="sec-9-4" class="mb-10 scroll-mt-20">
+				<h3 class="text-base sm:text-lg font-bold text-neutral-900 mb-4 flex items-center gap-2">
+					<span class="w-1.5 h-4 bg-neutral-900 rounded-full inline-block"></span>
+					9.4. Prototipar: Prototipo visual 3D y componentes integrados
+				</h3>
+				<DesignThinkingPrototipar />
+			</div>
+
+			<!-- 9.5 Testear e iterar -->
+			<div id="sec-9-5" class="mb-8 scroll-mt-20">
+				<h3 class="text-base sm:text-lg font-bold text-neutral-900 mb-4 flex items-center gap-2">
+					<span class="w-1.5 h-4 bg-neutral-900 rounded-full inline-block"></span>
+					9.5. Testear e iterar: Encuesta de validación y líneas base
+				</h3>
+				<DesignThinkingTestear />
+			</div>
+		</section>
+
+		<!-- ========================================== -->
+		<!-- SECCIÓN 10: EVIDENCIAS                     -->
+		<!-- ========================================== -->
+		<section id="sec-10" class="my-12 scroll-mt-16">
+			<h2 class="text-xl sm:text-2xl font-serif font-bold text-neutral-900 mb-6 pb-2 border-b border-neutral-200">
+				10. Evidencias
 			</h2>
 
 			<div class="my-6 rounded-xl border border-neutral-200 bg-white p-4 sm:p-5 shadow-xs space-y-6">
